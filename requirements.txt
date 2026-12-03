@@ -1,0 +1,9 @@
+streamlit
+pandas
+rdkit
+py3Dmol
+stmol
+ipywidgets
+ipython_genutils
+openpyxl
+xlrd
